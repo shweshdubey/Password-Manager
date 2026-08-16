@@ -79,7 +79,7 @@ The encryption key is stored separately in `key.key`.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/Password-Manager.git
+git clone https://github.com/shweshd/Password-Manager.git
 ```
 
 ### 2. Open the project directory
